@@ -7,8 +7,9 @@
         <AssemblyName>Qubed.Core</AssemblyName>
         <RootNamespace>Qubed.Core</RootNamespace>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
-        <Version>1.0.4</Version>
+        <Version>1.0.5</Version>
         <PackageReadmeFile>README.md</PackageReadmeFile>
+        <Description>A .NET library for modelling and manipulating twisty puzzles.</Description>
     </PropertyGroup>
 
     <ItemGroup>
